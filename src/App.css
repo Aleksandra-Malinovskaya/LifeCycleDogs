@@ -1,0 +1,35 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.see {
+  display: flex;
+}
+input {
+  height: 50%;
+  padding: 1%;
+  margin: auto 5%;
+}
+img {
+  width: 97%;
+}
+p,
+h3 {
+  text-align: left;
+}
+select {
+  display: block;
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.galery {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 33%;
+}
